@@ -6,77 +6,80 @@
 <title>Letter for TMoms</title>
 <meta name="description" content="Write a letter of support for live performances, music and drag events at Tattooed Mom, 530 South Street.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Inter:wght@400;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Atkinson+Hyperlegible:wght@400;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#121012);--ink:light-dark(#141014,#f6eef2);--soft:light-dark(#5d5058,#b9aab3);--line:light-dark(#e6dbe1,#3a2f36);--field:light-dark(#fff,#1d181c);--pink:#ff2e88;--yel:#ffd23f;--blk:#141014}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--paper:#f3ecdf;--ink:#1b1716;--soft:#5b5048;--pink:#ff3d8b;--teal:#19a7a2;--yel:#ffd84d;--white:#fffdf8}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
-.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
-button,input,textarea,select{font:inherit}
-:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+body{margin:0;background:var(--paper) radial-gradient(rgba(27,23,22,.08) 1px,transparent 1.3px) 0 0/7px 7px;color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Shrikhand,Georgia,serif;font-weight:400;margin:0;line-height:1.05}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-header{background:var(--pink);color:var(--blk);padding:28px 0 26px}
-header h1{font-size:clamp(32px,6vw,52px)}
-header p{margin:10px 0 0;max-width:62ch;font-size:17px}
-header .tag{display:inline-block;background:var(--blk);color:var(--yel);font-weight:700;font-size:14px;padding:4px 10px;border-radius:4px;margin-bottom:14px}
+header{position:relative;background:var(--pink) radial-gradient(rgba(27,23,22,.14) 1.2px,transparent 1.5px) 0 0/6px 6px;padding:34px 0 48px}
+header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:18px;background:var(--paper);clip-path:polygon(0 100%,0 40%,3% 75%,6% 20%,9% 70%,13% 35%,16% 80%,20% 30%,24% 65%,27% 15%,31% 70%,35% 40%,38% 85%,42% 25%,46% 60%,49% 20%,53% 75%,57% 35%,60% 70%,64% 15%,68% 65%,71% 40%,75% 80%,79% 25%,82% 60%,86% 30%,90% 75%,93% 20%,97% 60%,100% 35%,100% 100%)}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+header h1{font-size:clamp(38px,7vw,68px);color:var(--ink);text-shadow:3px 3px 0 var(--yel)}
+header p{margin:14px 0 0;max-width:58ch;font-size:18px}
+.stamp{width:132px;height:132px;border-radius:50%;background:var(--yel);border:3px solid var(--ink);display:grid;place-items:center;text-align:center;font-weight:700;line-height:1.15;transform:rotate(-9deg);box-shadow:4px 4px 0 var(--ink);font-size:15px;padding:12px}
+.stamp b{display:block;font-family:Shrikhand,serif;font-weight:400;font-size:22px}
+@media(max-width:600px){header .wrap{grid-template-columns:minmax(0,1fr)}.stamp{position:absolute;right:14px;top:-6px;width:96px;height:96px;font-size:12px}.stamp b{font-size:17px}header h1{padding-right:84px}}
 </style>
 <header>
   <div class="wrap">
-    <span class="tag">ZBA hearing, early 2027</span>
-    <h1>Write a letter for TMoms</h1>
-    <p>Tattooed Mom is asking the Zoning Board to allow live performances, music and drag events again at 530 South Street. Add your name and your reason, and this page builds the formal letter for you.</p>
+    <div>
+      <h1>Tattooed Mom needs your letters</h1>
+      <p>TMoms is going before the Zoning Board to bring live performances, music and drag back to 530 South Street. Letters from neighbors and regulars carry real weight. Fill this out and yours is ready to send in a couple of minutes.</p>
+    </div>
+    <div class="stamp" aria-label="Zoning hearing in early 2027"><span><b>ZBA</b>hearing early 2027</span></div>
   </div>
 </header>
 
 <style>
-main{padding:28px 0 40px}
-.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:start}
-@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
-form h2{font-size:24px;margin-bottom:14px}
-label.f{display:block;font-weight:600;margin:18px 0 6px}
-.hint{color:var(--soft);font-size:14px;font-weight:400}
-input[type=text],input[type=email],textarea{width:100%;background:var(--field);color:var(--ink);border:2px solid var(--line);border-radius:8px;padding:11px 12px;font-size:16px}
-input:focus,textarea:focus{border-color:var(--pink);outline:none}
+main{padding:30px 0 48px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:start}
+@media(max-width:880px){.grid{grid-template-columns:minmax(0,1fr)}}
+form h2{font-size:28px;margin-bottom:4px}
+label.f{display:block;font-weight:700;margin:22px 0 6px}
+.hint{color:var(--soft);font-size:15px;font-weight:400}
+input[type=text],input[type=email],textarea{width:100%;background:var(--white);border:2px solid var(--ink);border-radius:2px;padding:11px 12px;font-size:16px}
+input:focus,textarea:focus{outline:none;box-shadow:4px 4px 0 var(--pink)}
 textarea{min-height:170px;resize:vertical}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
 .chips label{position:relative}
 .chips input{position:absolute;opacity:0;inset:0}
-.chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:2px solid var(--line);border-radius:999px;cursor:pointer;font-size:15px;user-select:none}
-.chips input:checked+span{background:var(--blk);border-color:var(--blk);color:var(--yel)}
-:root:not([data-theme=light]) .chips input:checked+span{background:var(--yel);border-color:var(--yel);color:var(--blk)}
-@media (prefers-color-scheme:light){:root:not([data-theme=dark]) .chips input:checked+span{background:var(--blk);border-color:var(--blk);color:var(--yel)}}
-.chips input:focus-visible+span{outline:3px solid var(--pink);outline-offset:2px}
-.ideas{margin:8px 0 0;padding-left:18px;color:var(--soft);font-size:14px}
-.ideas li{margin:2px 0}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;background:var(--white);border:2px solid var(--ink);border-radius:2px;cursor:pointer;font-size:16px;user-select:none;transition:transform .08s}
+.chips label:nth-child(odd) span{transform:rotate(-.6deg)}
+.chips label:nth-child(even) span{transform:rotate(.5deg)}
+.chips input:checked+span{background:var(--yel);box-shadow:3px 3px 0 var(--ink);font-weight:700}
+.chips input:focus-visible+span{outline:3px solid var(--teal);outline-offset:2px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
 @media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}}
 .check{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}
 .check input{width:22px;height:22px;accent-color:var(--pink);flex:none}
-.pad{margin-top:10px;border:2px dashed var(--line);border-radius:8px;padding:8px 10px 10px}
+.pad{margin-top:8px}
 .padtop{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.link{background:none;border:0;color:var(--pink);font-weight:700;min-height:44px;padding:0 6px;cursor:pointer}
-.wizbtn{margin-top:10px;background:var(--yel);color:var(--blk);border:0;border-radius:8px;min-height:44px;padding:0 14px;font-weight:700;cursor:pointer}
-.wiz{margin-top:12px;border:2px solid var(--pink);border-radius:10px;padding:14px}
-.wizhead{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--soft);font-size:14px}
-.wiz h3{font-size:19px;margin:4px 0 4px;line-height:1.25}
-.wiz p{margin:0 0 10px;color:var(--soft);font-size:15px}
-.wiz input[type=text]{margin-top:4px}
-.wiznav{display:flex;gap:10px;margin-top:14px}
+.link{background:none;border:0;color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thickness:3px;min-height:44px;padding:0 6px;cursor:pointer}
+#cv{display:block;width:100%;height:130px;background:var(--white) linear-gradient(var(--ink),var(--ink)) 14px 96px/calc(100% - 28px) 1.5px no-repeat;border:2px solid var(--ink);border-radius:2px;touch-action:none;cursor:crosshair}
+.wizbtn{margin-top:10px;background:none;border:0;padding:6px 0;min-height:44px;font-weight:700;text-align:left;cursor:pointer;text-decoration:underline wavy var(--teal);text-decoration-thickness:2px;text-underline-offset:5px}
+.wiz{margin-top:12px;background:var(--white) repeating-linear-gradient(transparent 0 29px,#cfe3ea 29px 30px);border:2px solid var(--ink);border-left:6px solid var(--pink);padding:14px 16px;box-shadow:5px 5px 0 var(--ink)}
+.wizhead{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--soft);font-size:15px}
+.wiz h3{font-size:22px;margin:4px 0 6px}
+.wiz p{margin:0 0 12px;color:var(--soft);font-size:15px}
+.wiznav{display:flex;gap:12px;margin-top:16px}
 .wiznav .btn{flex:1}
-.draft{background:var(--field);border:2px solid var(--line);border-radius:8px;padding:12px;white-space:pre-wrap}
-#cv{display:block;width:100%;height:130px;background:#fff;border-radius:6px;touch-action:none;cursor:crosshair}
+.draft{background:var(--paper);border:2px dashed var(--ink);padding:12px;white-space:pre-wrap;font-family:"Courier Prime",monospace;font-size:15px}
 </style>
 <main>
 <div class="wrap grid">
 <form id="f" novalidate>
-  <h2>Your part</h2>
+  <h2>About you</h2>
+  <p class="hint" style="margin:0">Takes about two minutes. Your name and a real reason are what count.</p>
 
   <label class="f" for="name">Your full name</label>
   <input type="text" id="name" autocomplete="name" placeholder="First and last name">
@@ -84,21 +87,21 @@ textarea{min-height:170px;resize:vertical}
   <label class="f" id="relLabel">How are you connected to TMoms? <span class="hint">Pick any that fit</span></label>
   <div class="chips" role="group" aria-labelledby="relLabel" id="rels"></div>
 
-  <label class="f" for="reason">Why you support events there</label>
+  <label class="f" for="reason">Why you want events back</label>
   <textarea id="reason" placeholder="In your own words. A few honest sentences beat a long speech."></textarea>
-  <button type="button" class="wizbtn" id="wizOpen" aria-expanded="false" aria-controls="wiz">Not sure what to say? Help me write it</button>
+  <button type="button" class="wizbtn" id="wizOpen" aria-expanded="false" aria-controls="wiz">Stuck? Answer five quick questions and get a starting draft</button>
   <div class="wiz" id="wiz" hidden>
     <div class="wizhead"><b id="wizStep"></b><button type="button" class="link" id="wizClose">Close</button></div>
     <div id="wizBody"></div>
     <div class="wiznav">
-      <button type="button" class="btn b3" id="wizBack">Back</button>
+      <button type="button" class="btn b4" id="wizBack">Back</button>
       <button type="button" class="btn b1" id="wizNext">Next</button>
     </div>
   </div>
 
   <div class="two">
     <div>
-      <label class="f" for="addr">Your address <span class="hint">optional, helps for neighbors</span></label>
+      <label class="f" for="addr">Your address <span class="hint">optional</span></label>
       <input type="text" id="addr" autocomplete="street-address" placeholder="Street, city, ZIP">
     </div>
     <div>
@@ -108,54 +111,57 @@ textarea{min-height:170px;resize:vertical}
   </div>
 
   <label class="f">Signature</label>
-  <label class="check"><input type="checkbox" id="sig" checked><span>Sign it electronically with <b>/s/</b> and my name</span></label>
+  <label class="check"><input type="checkbox" id="sig" checked><span>Sign it with <b>/s/</b> and my name</span></label>
   <div class="pad">
-    <div class="padtop"><span class="hint">Or draw a signature for the PDF (optional)</span><button type="button" id="clr" class="link">Clear</button></div>
+    <div class="padtop"><span class="hint">Or sign with your finger for the PDF</span><button type="button" id="clr" class="link">Clear</button></div>
     <canvas id="cv" aria-label="Signature drawing area"></canvas>
   </div>
 </form>
 
 <style>
-.side{position:sticky;top:16px}
-@media(max-width:860px){.side{position:static}}
-.paper{background:#fff;color:#1a1a1a;border-radius:6px;box-shadow:0 1px 0 var(--line),0 10px 30px rgba(0,0,0,.18);padding:clamp(20px,4vw,44px);font:15px/1.5 "Source Serif 4",Georgia,serif;max-height:62vh;overflow:auto}
+.side{position:sticky;top:18px}
+@media(max-width:880px){.side{position:static}}
+.sheet{position:relative;margin-top:10px}
+.sheet::before,.sheet::after{content:"";position:absolute;top:-12px;width:92px;height:26px;background:rgba(255,216,77,.75);z-index:1}
+.sheet::before{left:22px;transform:rotate(-5deg)}
+.sheet::after{right:22px;transform:rotate(4deg)}
+.paper{background:var(--white);color:#1a1a1a;box-shadow:0 2px 0 rgba(0,0,0,.08),6px 8px 0 rgba(27,23,22,.85);padding:clamp(22px,4vw,44px);font:15px/1.55 "Courier Prime","Courier New",monospace;max-height:64vh;overflow:auto;transform:rotate(.4deg)}
 .paper p{margin:0 0 12px}
-.paper .gap{height:6px}
-.paper .ph{background:#fff1a8;border-radius:3px;padding:0 3px}
+.paper .ph{background:#ffe98a;padding:0 3px}
 .paper img{height:46px;width:auto;display:block;margin:2px 0}
-.actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:16px}
-.btn{min-height:50px;border:0;border-radius:8px;font-weight:700;font-size:16px;cursor:pointer;padding:0 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;text-align:center}
-.b1{background:var(--pink);color:var(--blk)}
-.b2{background:var(--blk);color:var(--yel)}
-:root:not([data-theme=light]) .b2{background:var(--yel);color:var(--blk)}
-@media (prefers-color-scheme:light){:root:not([data-theme=dark]) .b2{background:var(--blk);color:var(--yel)}}
-.b3{background:transparent;color:var(--ink);border:2px solid var(--line)}
-.wide{grid-column:1/-1}
-.msg{min-height:24px;margin:10px 0 0;font-weight:600}
-.msg.err{color:var(--pink)}
-.to{margin-top:14px;font-size:15px;color:var(--soft)}
+.actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:22px}
+.btn{min-height:52px;border:2px solid var(--ink);border-radius:2px;font-weight:700;font-size:17px;cursor:pointer;padding:0 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;text-align:center;color:var(--ink);box-shadow:4px 4px 0 var(--ink);transition:transform .08s,box-shadow .08s}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.b1{background:var(--pink)}
+.b2{background:var(--teal)}
+.b3{background:var(--yel)}
+.b4{background:var(--white)}
+.msg{min-height:26px;margin:14px 0 0;font-weight:700}
+.msg.err{color:#c4004f}
+.to{margin-top:10px;font-size:15px;color:var(--soft)}
 .to b{color:var(--ink);overflow-wrap:anywhere}
 </style>
 <aside class="side" aria-label="Your letter">
-  <div class="paper" id="paper" aria-live="polite"></div>
+  <div class="sheet"><div class="paper" id="paper" aria-live="polite"></div></div>
   <div class="actions">
     <button class="btn b1" type="button" id="send">Send by email</button>
-    <a class="btn b1" id="gmail" href="https://mail.google.com/" target="_blank" rel="noopener">Open in Gmail</a>
-    <button class="btn b2" type="button" id="pdf">Get the PDF</button>
-    <button class="btn b3" type="button" id="copy">Copy letter text</button>
+    <a class="btn b2" id="gmail" href="https://mail.google.com/" target="_blank" rel="noopener">Open in Gmail</a>
+    <button class="btn b3" type="button" id="pdf">Get the PDF</button>
+    <button class="btn b4" type="button" id="copy">Copy the text</button>
   </div>
   <p class="msg" id="msg" role="status"></p>
-  <p class="to">Goes to <b>tattooedmomphilly@gmail.com</b>. The email is all TMoms needs. The PDF is optional, for your records or to attach. If the email button does nothing, copy the letter and paste it into a new email to that address.</p>
+  <p class="to">It goes to <b>tattooedmomphilly@gmail.com</b>. The email is all they need. The PDF is just for your records or to attach. If the email button does nothing, copy the text and paste it into a new email.</p>
 </aside>
 </div>
 </main>
 
 <style>
-footer{background:var(--blk);color:#e9dfe5;padding:22px 0;font-size:14px}
-footer p{margin:0;max-width:75ch}
+footer{background:var(--ink);color:var(--paper);padding:24px 0;font-size:15px}
+footer p{margin:0;max-width:70ch}
+footer a{color:var(--yel)}
 </style>
 <footer>
-  <div class="wrap"><p>A community-made helper for TMoms' letter drive, using the letter template they shared. Everything you type stays on your device until you send it yourself.</p></div>
+  <div class="wrap"><p>Made by a fan of the shows, not by Tattooed Mom. The letter follows <a href="https://www.tattooedmomphilly.com/call-for-community-support-live-events-at-tattooed-mom/">their template</a>. Nothing you type leaves your device until you send it.</p></div>
 </footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
