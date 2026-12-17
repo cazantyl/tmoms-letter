@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
 <title>Letter for TMoms</title>
 <meta name="description" content="Write your letter of support for live shows, music and drag at Tattooed Mom, 530 South Street. Takes two minutes.">
 <meta property="og:type" content="website">
@@ -17,9 +19,11 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#ff3d8b">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Atkinson+Hyperlegible:wght@400;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:Shrikhand;font-weight:400;font-display:swap;src:url(/fonts/shrikhand-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-display:swap;src:url(/fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-weight:700;font-display:swap;src:url(/fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Courier Prime";font-weight:400;font-display:swap;src:url(/fonts/courier-prime-latin-400-normal.woff2) format("woff2")}
 :root{color-scheme:light;--paper:#f3ecdf;--ink:#1b1716;--soft:#5b5048;--pink:#ff3d8b;--teal:#19a7a2;--yel:#ffd84d;--white:#fffdf8}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--paper) radial-gradient(rgba(27,23,22,.08) 1px,transparent 1.3px) 0 0/7px 7px;color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
@@ -35,6 +39,7 @@ button,input,textarea{font:inherit;color:inherit}
 <style>
 header{position:relative;background:var(--pink) radial-gradient(rgba(27,23,22,.14) 1.2px,transparent 1.5px) 0 0/6px 6px;padding:34px 0 48px}
 header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:18px;background:var(--paper);clip-path:polygon(0 100%,0 40%,3% 75%,6% 20%,9% 70%,13% 35%,16% 80%,20% 30%,24% 65%,27% 15%,31% 70%,35% 40%,38% 85%,42% 25%,46% 60%,49% 20%,53% 75%,57% 35%,60% 70%,64% 15%,68% 65%,71% 40%,75% 80%,79% 25%,82% 60%,86% 30%,90% 75%,93% 20%,97% 60%,100% 35%,100% 100%)}
+header .tag{display:inline-block;background:var(--ink);color:var(--paper);font-weight:700;font-size:14px;padding:3px 10px;margin-bottom:14px;transform:rotate(-1deg)}
 header .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
 header h1{font-size:clamp(38px,7vw,68px);color:var(--ink);text-shadow:3px 3px 0 var(--yel)}
 header p{margin:14px 0 0;max-width:58ch;font-size:18px}
@@ -45,6 +50,7 @@ header p{margin:14px 0 0;max-width:58ch;font-size:18px}
 <header>
   <div class="wrap">
     <div>
+      <span class="tag">Unofficial, community-made</span>
       <h1>Tattooed Mom needs your letters</h1>
       <p>TMoms is going before the Zoning Board to bring live performances, music and drag back to 530 South Street. Letters from neighbors and regulars carry real weight. Fill this out and yours is ready to send in a couple of minutes.</p>
     </div>
@@ -59,6 +65,8 @@ main{padding:30px 0 48px}
 form h2{font-size:28px;margin-bottom:4px}
 label.f{display:block;font-weight:700;margin:22px 0 6px}
 .hint{color:var(--soft);font-size:15px;font-weight:400}
+.flat{margin:0}
+.link.flush{padding-left:0}
 input[type=text],input[type=email],textarea{width:100%;background:var(--white);border:2px solid var(--ink);border-radius:2px;padding:11px 12px;font-size:16px}
 input:focus,textarea:focus{outline:none;box-shadow:4px 4px 0 var(--pink)}
 textarea{min-height:170px;resize:vertical}
@@ -70,14 +78,9 @@ textarea{min-height:170px;resize:vertical}
 .chips label:nth-child(even) span{transform:rotate(.5deg)}
 .chips input:checked+span{background:var(--yel);box-shadow:3px 3px 0 var(--ink);font-weight:700}
 .chips input:focus-visible+span{outline:3px solid var(--teal);outline-offset:2px}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
-@media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}}
 .check{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}
 .check input{width:22px;height:22px;accent-color:var(--pink);flex:none}
-.pad{margin-top:8px}
-.padtop{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .link{background:none;border:0;color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thickness:3px;min-height:44px;padding:0 6px;cursor:pointer}
-#cv{display:block;width:100%;height:130px;background:var(--white) linear-gradient(var(--ink),var(--ink)) 14px 96px/calc(100% - 28px) 1.5px no-repeat;border:2px solid var(--ink);border-radius:2px;touch-action:none;cursor:crosshair}
 .wizbtn{margin-top:10px;background:none;border:0;padding:6px 0;min-height:44px;font-weight:700;text-align:left;cursor:pointer;text-decoration:underline wavy var(--teal);text-decoration-thickness:2px;text-underline-offset:5px}
 .wiz{margin-top:12px;background:var(--white) repeating-linear-gradient(transparent 0 29px,#cfe3ea 29px 30px);border:2px solid var(--ink);border-left:6px solid var(--pink);padding:14px 16px;box-shadow:5px 5px 0 var(--ink)}
 .wizhead{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--soft);font-size:15px}
@@ -85,13 +88,14 @@ textarea{min-height:170px;resize:vertical}
 .wiz p{margin:0 0 12px;color:var(--soft);font-size:15px}
 .wiznav{display:flex;gap:12px;margin-top:16px}
 .wiznav .btn{flex:1}
+.wzt{min-height:110px}
 .draft{background:var(--paper);border:2px dashed var(--ink);padding:12px;white-space:pre-wrap;font-family:"Courier Prime",monospace;font-size:15px}
 </style>
 <main>
 <div class="wrap grid">
 <form id="f" novalidate>
   <h2>About you</h2>
-  <p class="hint" style="margin:0">Takes about two minutes. Your name and a real reason are what count.</p>
+  <p class="hint flat">Takes about two minutes. Your name and a real reason are what count.</p>
 
   <label class="f" for="name">Your full name</label>
   <input type="text" id="name" autocomplete="name" placeholder="First and last name">
@@ -111,23 +115,13 @@ textarea{min-height:170px;resize:vertical}
     </div>
   </div>
 
-  <div class="two">
-    <div>
-      <label class="f" for="addr">Your address <span class="hint">optional</span></label>
-      <input type="text" id="addr" autocomplete="street-address" placeholder="Street, city, ZIP">
-    </div>
-    <div>
-      <label class="f" for="mail">Your email <span class="hint">optional</span></label>
-      <input type="email" id="mail" autocomplete="email" placeholder="you@example.com">
-    </div>
-  </div>
-
   <label class="f">Signature</label>
   <label class="check"><input type="checkbox" id="sig" checked><span>Sign it with <b>/s/</b> and my name</span></label>
-  <div class="pad">
-    <div class="padtop"><span class="hint">Or sign with your finger for the PDF</span><button type="button" id="clr" class="link">Clear</button></div>
-    <canvas id="cv" aria-label="Signature drawing area"></canvas>
-  </div>
+
+  <label class="f">On this device</label>
+  <label class="check"><input type="checkbox" id="remember"><span>Remember my draft on this device</span></label>
+  <p class="hint flat">Off by default. Leave it off on a shared or work computer.</p>
+  <button type="button" class="link flush" id="clearAll">Clear everything I typed</button>
 </form>
 
 <style>
@@ -140,7 +134,6 @@ textarea{min-height:170px;resize:vertical}
 .paper{background:var(--white);color:#1a1a1a;box-shadow:0 2px 0 rgba(0,0,0,.08),6px 8px 0 rgba(27,23,22,.85);padding:clamp(22px,4vw,44px);font:15px/1.55 "Courier Prime","Courier New",monospace;max-height:64vh;overflow:auto;transform:rotate(.4deg)}
 .paper p{margin:0 0 12px}
 .paper .ph{background:#ffe98a;padding:0 3px}
-.paper img{height:46px;width:auto;display:block;margin:2px 0}
 .actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:22px}
 .btn{min-height:52px;border:2px solid var(--ink);border-radius:2px;font-weight:700;font-size:17px;cursor:pointer;padding:0 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;text-align:center;color:var(--ink);box-shadow:4px 4px 0 var(--ink);transition:transform .08s,box-shadow .08s}
 .btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
@@ -152,6 +145,7 @@ textarea{min-height:170px;resize:vertical}
 .msg.err{color:#c4004f}
 .to{margin-top:10px;font-size:15px;color:var(--soft)}
 .to b{color:var(--ink);overflow-wrap:anywhere}
+.note{margin-top:16px;padding:12px 14px;border:2px dashed var(--ink);background:var(--white);font-size:15px;line-height:1.5}
 </style>
 <aside class="side" aria-label="Your letter">
   <div class="sheet"><div class="paper" id="paper" aria-live="polite"></div></div>
@@ -162,7 +156,8 @@ textarea{min-height:170px;resize:vertical}
     <button class="btn b4" type="button" id="copy">Copy the text</button>
   </div>
   <p class="msg" id="msg" role="status"></p>
-  <p class="to">It goes to <b>tattooedmomphilly@gmail.com</b>. The email is all they need. The PDF is just for your records or to attach. If the email button does nothing, copy the text and paste it into a new email.</p>
+  <p class="to">It goes to <b>tattooedmomphilly@gmail.com</b>. If the email button does nothing, copy the text and paste it into a new email.</p>
+  <div class="note"><b>Before you send:</b> letters to the Zoning Board may become public record, so include only what you're comfortable having on file. This page never sends anything anywhere. "Send by email" hands the letter to your own email app. "Open in Gmail" hands it to Google.</div>
 </aside>
 </div>
 </main>
@@ -173,234 +168,10 @@ footer p{margin:0;max-width:70ch}
 footer a{color:var(--yel)}
 </style>
 <footer>
-  <div class="wrap"><p>Made by a fan of the shows, not by Tattooed Mom. The letter follows <a href="https://www.tattooedmomphilly.com/call-for-community-support-live-events-at-tattooed-mom/">their template</a>. Nothing you type leaves your device until you send it.</p></div>
+  <div class="wrap"><p>Made by a fan of the shows, not by Tattooed Mom. The letter follows <a href="https://www.tattooedmomphilly.com/call-for-community-support-live-events-at-tattooed-mom/">their template</a>. No tracking, no database, no data sent from this page. <a href="https://github.com/cazantyl/tmoms-letter">See the source code</a>.</p></div>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-<script>
-{
-const TO='tattooedmomphilly@gmail.com';
-const SUBJ='Letter of Support RE: 530 South Street, Philadelphia, PA 19147';
-const RELS=['neighbor','resident','business owner','neighborhood worker','patron','community partner'];
-const LABELS=['Neighbor','Nearby resident','Local business owner','Work in the area','Patron','Community partner'];
-const PHR=['a neighbor','a resident of the surrounding neighborhood','a local business owner','someone who works in the neighborhood','a patron of Tattooed Mom','a community partner of Tattooed Mom'];
-const $=id=>document.getElementById(id);
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-
-$('rels').innerHTML=RELS.map((r,i)=>`<label><input type="checkbox" id="rel${i}" value="${r}"><span>${LABELS[i]}</span></label>`).join('');
-
-const today=()=>new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
-const joinList=a=>a.length<2?a.join(''):a.length==2?a.join(' and '):a.slice(0,-1).join(', ')+', and '+a.at(-1);
-
-function data(){
-  return{
-    name:$('name').value.trim(),
-    rels:RELS.filter((r,i)=>$('rel'+i).checked),
-    reason:$('reason').value.trim(),
-    addr:$('addr').value.trim(),
-    mail:$('mail').value.trim(),
-    sig:$('sig').checked
-  };
-}
-
-function blocks(d){
-  const rel=d.rels.length?joinList(d.rels.map(r=>PHR[RELS.indexOf(r)])):'a supporter of Tattooed Mom';
-  const paras=d.reason?d.reason.split(/\n\s*\n/).map(s=>s.replace(/\s*\n\s*/g,' ').trim()).filter(Boolean):[];
-  return[
-    [today()],
-    ['Honorable William Bergman','Zoning Board of Adjustment','City of Philadelphia','1515 Arch Street, 18th Floor','Philadelphia, PA 19102'],
-    ['RE: 530 South Street, Philadelphia, PA 19147','Zoning Board of Adjustment, Philadelphia County'],
-    ['Dear Chairman Bergman,'],
-    [`I am writing in support of Tattooed Mom, the business located at 530 South Street. I am ${rel}. I support the use for assembly and entertainment on the first and second floor of this restaurant.`],
-    ...(paras.length?paras.map(p=>[p]):[[{ph:'Your personal reason for supporting events and entertainment here.'}]]),
-    ['Respectfully submitted,'],
-    [...(sigImg?[{img:sigImg}]:[]),...(d.sig?[d.name?'/s/ '+d.name:{ph:'/s/ Your name'}]:[]),d.name||{ph:'Your name'},...(d.addr?[d.addr]:[]),...(d.mail?[d.mail]:[])]
-  ];
-}
-
-function plain(d){
-  return blocks(d).map(b=>b.filter(l=>!l.img).map(l=>typeof l=='string'?l:'').join('\n')).join('\n\n');
-}
-
-function render(){
-  const d=data();
-  $('paper').innerHTML=blocks(d).map(b=>'<p>'+b.map(l=>typeof l=='string'?esc(l):l.img?`<img alt="Your drawn signature" src="${esc(l.img)}">`:`<span class="ph">${esc(l.ph)}</span>`).join('<br>')+'</p>').join('').replace(/(<img[^>]*>)<br>/g,'$1');
-  $('gmail').href=`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(TO)}&su=${encodeURIComponent(SUBJ)}&body=${encodeURIComponent(plain(d))}`;
-  save();
-}
-
-function check(){
-  const d=data(),miss=[];
-  if(!d.name)miss.push('your name');
-  if(!d.rels.length)miss.push('how you are connected');
-  if(!d.reason)miss.push('your reason');
-  if(miss.length){say('Add '+joinList(miss)+' first.',true);return null}
-  return d;
-}
-function say(t,err){const m=$('msg');m.textContent=t;m.className='msg'+(err?' err':'')}
-
-function buildPdf(d){
-  const {jsPDF}=window.jspdf;
-  const doc=new jsPDF({unit:'pt',format:'letter'});
-  const M=72,W=612-M*2,H=792,LH=16;
-  let y=M;
-  doc.setFont('times','normal');doc.setFontSize(12);
-  for(const b of blocks(d)){
-    for(const l of b){
-      if(l.img){
-        const ih=40,iw=Math.min(W,ih*sigAspect);
-        if(y+ih>H-M){doc.addPage();y=M}
-        doc.addImage(l.img,'PNG',M,y-4,iw,ih);y+=ih+4;continue;
-      }
-      const lines=doc.splitTextToSize(typeof l=='string'?l:'',W);
-      for(const ln of lines){
-        if(y>H-M){doc.addPage();y=M}
-        doc.text(ln,M,y);y+=LH;
-      }
-    }
-    y+=LH*0.8;
-  }
-  return doc.output('blob');
-}
-const fname=d=>'TMoms support letter - '+d.name.replace(/[^\p{L}\p{N} .-]/gu,'').trim()+'.pdf';
-
-$('pdf').addEventListener('click',async()=>{
-  const d=check();if(!d)return;
-  if(!window.jspdf){say('The PDF maker did not load. Try reloading the page.',true);return}
-  const blob=buildPdf(d),name=fname(d);
-  const file=new File([blob],name,{type:'application/pdf'});
-  const touch=matchMedia('(pointer:coarse)').matches;
-  try{
-    if(touch&&navigator.canShare?.({files:[file]})){
-      await navigator.share({files:[file],title:'TMoms support letter'});
-      say('Shared. Pick Mail to attach it to an email to TMoms.');return;
-    }
-  }catch(e){if(e.name==='AbortError')return}
-  try{
-    const u=URL.createObjectURL(blob),a=document.createElement('a');
-    a.href=u;a.download=name;document.body.append(a);a.click();a.remove();
-    setTimeout(()=>URL.revokeObjectURL(u),4000);
-    say('PDF ready. Check your downloads.');
-  }catch(e){say('Your browser blocked the download. Use Copy letter text instead.',true)}
-});
-
-$('send').addEventListener('click',()=>{
-  const d=check();if(!d)return;
-  location.href=`mailto:${TO}?subject=${encodeURIComponent(SUBJ)}&body=${encodeURIComponent(plain(d))}`;
-  say('Your email app should open with the letter filled in. Review it and hit send.');
-});
-
-$('gmail').addEventListener('click',e=>{
-  if(!check()){e.preventDefault();return}
-  say('Gmail should open with the letter filled in. Review it and hit send.');
-});
-
-let sigImg='',sigAspect=3;
-const cv=$('cv'),cx=cv.getContext('2d');
-let box=null,drawing=false,last=null;
-function sizeCv(){const r=window.devicePixelRatio||1;cv.width=cv.clientWidth*r;cv.height=cv.clientHeight*r;cx.setTransform(r,0,0,r,0,0);cx.lineWidth=2.4;cx.lineCap='round';cx.lineJoin='round';cx.strokeStyle='#111';box=null}
-sizeCv();
-const pt=e=>{const r=cv.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};
-cv.addEventListener('pointerdown',e=>{drawing=true;last=pt(e);cv.setPointerCapture(e.pointerId);grow(last)});
-cv.addEventListener('pointermove',e=>{if(!drawing)return;const p=pt(e);cx.beginPath();cx.moveTo(last.x,last.y);cx.lineTo(p.x,p.y);cx.stroke();last=p;grow(p)});
-const end=()=>{if(!drawing)return;drawing=false;exportSig()};
-cv.addEventListener('pointerup',end);cv.addEventListener('pointercancel',end);
-function grow(p){box=box?{x0:Math.min(box.x0,p.x),y0:Math.min(box.y0,p.y),x1:Math.max(box.x1,p.x),y1:Math.max(box.y1,p.y)}:{x0:p.x,y0:p.y,x1:p.x,y1:p.y}}
-function exportSig(){
-  if(!box)return;
-  const r=window.devicePixelRatio||1,pad=6;
-  const x=Math.max(0,(box.x0-pad)*r),y=Math.max(0,(box.y0-pad)*r);
-  const w=Math.min(cv.width-x,(box.x1-box.x0+pad*2)*r),h=Math.min(cv.height-y,(box.y1-box.y0+pad*2)*r);
-  if(w<4||h<4)return;
-  const t=document.createElement('canvas');t.width=w;t.height=h;
-  t.getContext('2d').drawImage(cv,x,y,w,h,0,0,w,h);
-  sigImg=t.toDataURL('image/png');sigAspect=w/h;render();
-}
-$('clr').addEventListener('click',()=>{cx.clearRect(0,0,cv.width,cv.height);box=null;sigImg='';render()});
-
-const WZ=[
-  {k:'go',q:'What brings you to Tattooed Mom?',hint:'Pick any that fit.',multi:true,opts:[['drag','drag shows'],['music','live music'],['comedy','comedy and open mics'],['art','art markets and community events'],['hang','food and drinks with friends']]},
-  {k:'often',q:'How often do you go?',hint:'Pick one, or skip.',opts:[['wk','every week or so'],['mo','a few times a month'],['yr','a few times a year'],['first','I want to go once events are back']]},
-  {k:'since',q:'How long have you been going?',hint:'Optional. For example: since 2015, or for about ten years.',text:'since…'},
-  {k:'mean',q:'What do these events mean to you or the community?',hint:'Pick any that fit.',multi:true,opts:[['safe','a safe space for LGBTQ+ people'],['stage','a stage for local artists and performers'],['expr','an outlet for creative expression'],['comm','a place to find community'],['culture','part of what makes South Street and Philadelphia unique'],['biz','a draw that brings people to South Street businesses']]},
-  {k:'mem',q:'Is there a show, performer or moment that stuck with you?',hint:'Optional, but one real detail makes a letter much stronger. Write a sentence or two.',text:'For example: the first drag show I ever saw was upstairs at TMoms…',long:true},
-];
-let ws=0,wa={};
-const sentence=s=>{s=s.trim();if(!s)return'';s=s[0].toUpperCase()+s.slice(1);return/[.!?]$/.test(s)?s:s+'.'};
-function compose(){
-  const pick=(k)=>{const st=WZ.find(x=>x.k==k);const v=wa[k];if(!v)return[];return(Array.isArray(v)?v:[v]).map(id=>st.opts.find(o=>o[0]==id)[1])};
-  const out=[];
-  const go=pick('go'),often=wa.often,since=(wa.since||'').trim().replace(/[.]$/,'');
-  if(often=='first'){
-    out.push(go.length?`I want to see ${joinList(go)} at Tattooed Mom once live events are allowed again.`:'I want to see live events at Tattooed Mom once they are allowed again.');
-  }else if(go.length||often||since){
-    let s=`I come to Tattooed Mom${go.length?' for '+joinList(go):''}`;
-    if(often)s+=`, ${pick('often')[0]}`;
-    if(since)s+=`, and have ${/^(since|for)\b/i.test(since)?since:'since '+since}`;
-    out.push(s+'.');
-  }
-  const mean=pick('mean').filter(m=>!m.startsWith('a draw'));
-  if(mean.length)out.push(`To me, these events are ${joinList(mean)}.`);
-  if((wa.mean||[]).includes('biz'))out.push('They also bring people to South Street, which helps the businesses around it.');
-  if(wa.mem&&wa.mem.trim())out.push(sentence(wa.mem));
-  out.push('Live performances, music and drag make Tattooed Mom a vital part of this neighborhood, and I hope the Board will allow them to return.');
-  return out.join(' ');
-}
-function wizDraw(){
-  const last=ws==WZ.length;
-  $('wizStep').textContent=last?'Your draft':`Question ${ws+1} of ${WZ.length}`;
-  $('wizBack').disabled=ws==0;$('wizBack').style.visibility=ws==0?'hidden':'visible';
-  $('wizNext').textContent=last?'Use this draft':ws==WZ.length-1?'See my draft':'Next';
-  if(last){
-    $('wizBody').innerHTML=`<h3>Here's a starting point</h3><p>It's built only from your answers. Edit it however you like once it's in the box.</p><div class="draft" id="wizDraft"></div>`;
-    $('wizDraft').textContent=compose();return;
-  }
-  const st=WZ[ws],v=wa[st.k];
-  let h=`<h3>${esc(st.q)}</h3><p>${esc(st.hint)}</p>`;
-  if(st.opts)h+=`<div class="chips">${st.opts.map(([id,t])=>`<label><input type="${st.multi?'checkbox':'radio'}" name="wz" value="${id}"${(Array.isArray(v)?v.includes(id):v==id)?' checked':''}><span>${esc(t[0].toUpperCase()+t.slice(1))}</span></label>`).join('')}</div>`;
-  else h+=st.long?`<textarea id="wzt" style="min-height:110px" placeholder="${esc(st.text)}">${esc(v||'')}</textarea>`:`<input type="text" id="wzt" placeholder="${esc(st.text)}" value="${esc(v||'')}">`;
-  $('wizBody').innerHTML=h;
-}
-function wizRead(){
-  if(ws>=WZ.length)return;
-  const st=WZ[ws];
-  if(st.opts){const c=[...$('wizBody').querySelectorAll('input:checked')].map(e=>e.value);wa[st.k]=st.multi?c:(c[0]||'')}
-  else wa[st.k]=$('wzt').value;
-}
-$('wizBody').addEventListener('click',e=>{const i=e.target.closest('label')?.querySelector('input[type=radio]');if(i&&i.checked&&i.dataset.was){i.checked=false;e.preventDefault()}$('wizBody').querySelectorAll('input[type=radio]').forEach(r=>r.dataset.was=r.checked?'1':'')});
-$('wizBody').addEventListener('input',e=>e.stopPropagation());
-$('wizBody').addEventListener('change',e=>e.stopPropagation());
-$('wizOpen').addEventListener('click',()=>{const w=$('wiz');w.hidden=!w.hidden;$('wizOpen').setAttribute('aria-expanded',String(!w.hidden));if(!w.hidden){ws=0;wizDraw()}});
-$('wizClose').addEventListener('click',()=>{wizRead();$('wiz').hidden=true;$('wizOpen').setAttribute('aria-expanded','false')});
-$('wizBack').addEventListener('click',()=>{wizRead();if(ws>0){ws--;wizDraw()}});
-$('wizNext').addEventListener('click',()=>{
-  if(ws==WZ.length){
-    const r=$('reason'),txt=compose();
-    r.value=r.value.trim()?r.value.trim()+'\n\n'+txt:txt;
-    $('wiz').hidden=true;$('wizOpen').setAttribute('aria-expanded','false');
-    render();r.focus();say('Draft added. Read it over and make it sound like you.');return;
-  }
-  wizRead();ws++;wizDraw();
-});
-
-$('copy').addEventListener('click',async()=>{
-  const d=check();if(!d)return;
-  try{await navigator.clipboard.writeText(plain(d));say('Letter copied. Paste it into an email to '+TO+'.')}
-  catch(e){say('Copy was blocked. Select the letter above and copy it by hand.',true)}
-});
-
-const KEY='tmoms-letter-v1';
-function save(){try{localStorage.setItem(KEY,JSON.stringify(data()))}catch(e){}}
-try{
-  const s=JSON.parse(localStorage.getItem(KEY)||'null');
-  if(s){['name','reason','addr','mail'].forEach(k=>{if(s[k])$(k).value=s[k]});RELS.forEach((r,i)=>{$('rel'+i).checked=(s.rels||[]).includes(r)})}
-}catch(e){}
-
-$('f').addEventListener('input',render);
-$('f').addEventListener('change',render);
-$('f').addEventListener('submit',e=>e.preventDefault());
-render();
-}
-</script>
+<script src="/vendor/jspdf.umd.min.js"></script>
+<script src="/app.js"></script>
 </body>
 </html>
